@@ -4,6 +4,8 @@ First clone (download to zip) the git into a folder, [Timer](https://github.com/
 
 Unpack the zip into a folder
 
+put a picture in the folder named Icon.png to be the con
+
 Open index.html in your browser
 
 
