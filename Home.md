@@ -3,7 +3,7 @@ This is the wiki page which will show how to use the timer. (adding instructiona
 
 ### Instructions
 
-1. First **clone** (download to zip) the git into a folder, [Click here to view timer](https://github.com/2022amcqueen/IncrementalTimer)
+1. First **clone** (download to zip) the git into a folder, [[Click Here]](https://github.com/2022amcqueen/IncrementalTimer/archive/Files.zip)
 
 2. **Unpack the zip** into a folder
 
